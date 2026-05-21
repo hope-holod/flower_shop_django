@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+{% block content %}
+{% load static %}
+
+<link rel="stylesheet" href="{% static 'css/index.css' %}">
+<link rel="stylesheet" href="{% static 'css/app.css' %}">
+
+<section class="auth-section">
+    <div class="auth-box">
+        <h1 class="section-title">Профиль</h1>
+
+        <p>Вы вошли как: <strong>{{ request.user.username }}</strong></p>
+        <p>Email: <strong>{{ request.user.email }}</strong></p>
+
+        <a href="/logout/" class="btn">Выйти</a>
+    </div>
+</section>
+{% endblock %}

@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+{% block content %}
+{% load static %}
+<link rel="stylesheet" href="{% static 'css/index.css' %}">
+<link rel="stylesheet" href="{% static 'css/app.css' %}">
+
+
+<section class="product-section">
+    <a href="/catalog/" class="back-link">← Вернуться в каталог</a>
+    <div class="product-container">
+
+        <div class="product-image">
+            <img src="/static/{{ product.image }}" alt="{{ product.title }}">
+        </div>
+
+        <div class="product-info">
+            <h1 class="section-title">{{ product.title }}</h1>
+
+            <p class="price">{{ product.price }} ₽</p>
+
+            <p>{{ product.description }}</p>
+
+            <div class="actions">
+                <a href="#" class="btn btn-card">В корзину</a>
+                <a href="#" class="btn btn-card">В избранное</a>
+            </div>
+        </div>
+
+    </div>
+
+
+</section>
+{% endblock %}

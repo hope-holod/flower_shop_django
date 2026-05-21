@@ -1,0 +1,493 @@
+/* Общие стили */
+body {
+  font-family: "Montserrat", sans-serif;
+  background-color: #000000;
+  color: #ffffff;
+}
+
+.layout {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Баннер */
+.banner-section { 
+  background-color: #111111; /* тёмная тема */ color: #ffffff; 
+  border-radius: 50px; 
+  padding: 40px 40px 0px 40px; 
+  /* margin-bottom: 90px;  */
+  display: flex; 
+  justify-content: center; 
+  align-items: center; 
+} 
+.banner-section .btn{ 
+  margin-top: 7px;
+} 
+/* .banner-container { 
+  display: flex; 
+  justify-content: space-between; 
+  align-items: center; 
+  max-width: 1200px; 
+ width: 100%; 
+  gap: 40px; 
+}  */
+.banner-text{ 
+  flex: 1; 
+  max-width: 600px; 
+  padding-bottom: 40px;
+} 
+.banner-title { 
+  font-family: 'EB Garamond', serif; 
+  font-size: 48px; 
+  font-weight: normal; 
+  margin-top: 0px; 
+  max-width: 600px; 
+} 
+.banner-text p { 
+  margin-bottom: 15px; 
+  max-width: 450px; 
+  /* line-height: 1.6;  */
+} 
+.banner-image{ 
+  max-width: 400px; 
+} 
+/* .banner-image img{ 
+  border-radius: 20px; 
+   max-width: 400px; 
+}  */
+/* Кнопка */ 
+.btn { 
+  display: inline-block; 
+  padding: 12px 24px; 
+  border-radius: 50px; 
+  border: 1px solid #fff; 
+  background: #E6528A; 
+  color: #fff; 
+  text-decoration: none; 
+  transition: 0.3s; } 
+.btn:hover { 
+  background: #FFA6D6;
+  color: #000; }
+.title {
+  font-family: 'EB Garamond', serif;
+}
+
+/* Кнопки */
+.btn {
+  display: inline-block;
+  background: #E6528A;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+}
+.btn:hover {
+  background: #cc3366;
+}
+
+/* Поиск */
+.search {
+  background-color: #E6528A;
+  color: #fff;
+}
+.search-bar input {
+  padding: 5px;
+  background: #111;
+  border: 1px solid #444;
+  color: #fff;
+}
+.search-bar{
+  display: flex;
+}
+.search-bar button {
+  background: #E6528A;
+  border: none;
+  color: #fff;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+/* Логотип */
+.logo {
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+/* Карточки */
+.card {
+  padding: 2em;
+  border: 1px solid #444;
+  margin: 10px;
+}
+.product-card {
+  border: 1px solid #444;
+  padding: 15px;
+  text-align: center;
+  margin: 10px;
+  display: inline-block;
+  width: 200px;
+}
+.product-card img {
+  max-width: 100%;
+  border-radius: 5px;
+}
+
+/* Секции */
+.about-section, .catalog-section, .reviews-section, .contacts-section {
+  /* padding: 40px; */
+  margin: 20px auto;
+  max-width: 1200px;
+  background: #000;
+  color: #fff;
+}
+
+/* Отзывы */
+.review {
+  margin: 15px;
+  padding: 10px;
+  border-left: 3px solid #E6528A;
+}
+
+/* Контакты */
+.contacts-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+}
+.contacts-info {
+  max-width: 300px;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  /* align-items: center; */
+  padding: 15px;
+  background: #000;
+  color: #fff;
+}
+.main-nav ul {
+  list-style: none;         /* убираем точки */
+  padding: 0;
+  margin: 0;
+  display: flex;            /* делаем меню в строчку */
+  gap: 20px;               /* расстояние между пунктами */
+}
+.main-nav{
+  margin-top: 25px;           
+}
+/* .main-nav li {
+  display: inline-block;    /* каждый пункт — как строчный блок
+} */
+
+.main-nav a {
+  text-decoration: none;
+  color: #fff;              /* или другой цвет текста */
+  font-weight: 500;
+  padding: 8px 12px;
+}
+
+.main-nav a:hover {
+  color: #E6528A;
+}
+
+
+/* скрываем вложенные списки */
+.main-nav ul ul {
+  display: none;
+  /* position: absolute;
+  top: 100;  
+  left: 0; */
+  background: #111;
+  padding: 10px 5px;
+  border-radius: 5px;
+  max-width: 210px;
+  /* z-index: 1000; */
+}
+
+/* показываем при наведении */
+.main-nav li:hover > ul {
+  display: block;
+}
+
+/* оформление подпунктов */
+.main-nav ul ul li {
+  margin: 0;
+  padding: 0;
+}
+
+.main-nav ul ul a {
+  padding: 8px 12px;
+  color: #fff;
+}
+
+.main-nav ul ul a:hover {
+  color: #E6528A;
+    /* background: #E6528A;
+  border-radius: 5px;
+  color: #000; */
+}
+
+
+
+.icons-nav{
+  margin-top: 18px;  
+}
+.icons-nav img {
+  width: 25px;
+  margin: 0 5px;
+  cursor: pointer;
+}
+
+/* Footer */
+.footer {
+  background: #000;
+  color: #fff;
+  padding: 20px;
+}
+.footer-container{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+.footer-logo {
+  max-width: 70px;
+  /* margin: 0 auto 10px; */
+}
+.btn {
+  padding: 12px 24px;
+  border-radius: 50px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+  font-family: "Montserrat", sans-serif;
+}
+
+/* Варианты */
+.btn-primary {
+  background: #fff;
+  color: #000;
+}
+.btn-primary:hover {
+  background: #F0A6D6;
+  color: #fff;
+}
+
+.btn-card {
+  background: #E6528A;
+  color: #fff;
+  font-weight: 400;
+  margin: 7px 0px;
+}
+.btn-card:hover {
+  background: #FFA6D6;
+}
+
+.btn-review {
+  background: #E6528A;
+  color: #fff;
+  padding: 10px 20px;
+}
+
+.btn-order {
+  background: #E6528A;
+  color: #fff;
+}
+.btn-order:hover {
+  background: #FFA6D6;
+}
+.section-title {
+  font-family: 'EB Garamond', serif;
+  font-size: 46px;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+  color: #fff;
+}
+.product-card {
+  background: #111;
+  border: 1px solid #444;
+  border-radius: 30px;
+  padding: 20px;
+  text-align: center;
+  width: 280px;
+  margin: 15px;
+  color: #fff;
+}
+.product-card img {
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+.product-card h3 {
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+.product-card .description {
+  font-size: 14px;
+  color: #aaa;
+}
+.product-card .price {
+  font-size: 16px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 15px;
+}
+.favorite-icon {
+  width: 25px;
+  cursor: pointer;
+}
+.review-card {
+  position: relative;
+  background: #111;
+  color: #fff;
+  padding: 20px;
+  border-radius: 20px;
+  width: 350px;
+  margin: 15px;
+  box-shadow: 0 0 10px #222;
+}
+.quote-icon {
+  position: absolute;
+  top: -20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 40px;
+}
+.review-header {
+  text-align: center;
+  margin-top: 30px;
+}
+.review-body {
+  margin-top: 15px;
+  font-size: 14px;
+}
+.delete-btn {
+  position: absolute;
+  right: 15px;
+  top: 15px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+.delete-btn img {
+  width: 20px;
+  opacity: 0.5;
+}
+.delete-btn img:hover {
+  opacity: 1;
+}
+
+.search-bar {
+  display: flex;
+  align-items: flex-start;
+  /* border: 1px solid #ccc; */
+  border-radius: 50px;
+  /* overflow: hidden; */
+  /* background: #fff; */
+  max-width: 400px;
+  margin-top: 10px;
+}
+
+.search-bar input {
+  flex: 1;
+  padding: 10px 15px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 16px;
+  border-radius: 50px 0 0 50px;
+}
+
+.search-bar button {
+  background: #E6528A;
+  border: none;
+  padding: 8px 15px;
+  cursor: pointer;
+  border-radius: 0 50px 50px 0;
+}
+
+.search-bar button:hover {
+  background: #FFA6D6;
+}
+
+.search-bar img {
+  width: 20px;
+  height: 20px;
+}
+.social-links a{
+ margin: 0;
+ padding: 0;
+}
+.social-links p{
+ margin: 0;
+ padding: 0;
+}
+.contacts-section .btn{
+margin-top: 15px;
+}
+
+.flowers-decoration {
+  /* position: fixed; фиксируем относительно экрана */
+  top: 0;
+  left: 0;
+  width: 80%;
+  height: 80%;
+  pointer-events: none; /* чтобы не мешали кликам */
+  z-index: -1; /* отправляем за контент */
+}
+
+.flower {
+  position: absolute;
+  opacity: 1; /* можно сделать чуть прозрачными */
+  max-width: 250px;
+}
+
+/* Позиции по краям */
+.flower-left {
+  left: 0;
+}
+.flower-right {
+  right: 0;
+}
+
+/* Индивидуальные позиции */
+.flower-pos1 {
+  top: 340px;
+}
+.flower-pos2 {
+  top: 800px;
+}
+.flower-pos3 {
+  top: 1800px;
+}
+.flower-pos4 {
+  top: 500px;
+}
+.flower-pos5 {
+  top: 1100px;
+}
+.home-products{
+  text-align: center;
+}
+.home-products .btn_{
+  margin-top: 15px;
+  width: 300px;
+}

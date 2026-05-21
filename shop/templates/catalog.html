@@ -1,0 +1,54 @@
+{% extends 'base.html' %}
+{% block content %}
+{% load static %}
+<link rel="stylesheet" href="{% static 'css/catalog.css' %}">
+
+
+<h2 class="title section-title">
+  Каталог
+</h2>
+
+<form method="get" class="catalog-filters">
+    <select name="category" aria-label="Фильтр по категории" class="auth-input">
+        <option value="">Все категории</option>
+        {% for c in categories %}
+            <option value="{{ c }}" {% if request.GET.category == c %}selected{% endif %}>
+                {{ c }}
+            </option>
+        {% endfor %}
+    </select>
+
+    <select name="sort" aria-label="Сортировка" class="catalog-select auth-input">
+        <option value="">Без сортировки</option>
+        <option value="price_asc" {% if request.GET.sort == 'price_asc' %}selected{% endif %}>Цена ↑</option>
+        <option value="price_desc" {% if request.GET.sort == 'price_desc' %}selected{% endif %}>Цена ↓</option>
+        <option value="alpha_asc" {% if request.GET.sort == 'alpha_asc' %}selected{% endif %}>A → Я</option>
+        <option value="alpha_desc" {% if request.GET.sort == 'alpha_desc' %}selected{% endif %}>Я → A</option>
+    </select>
+
+    <input type="number" name="min_price" placeholder="Мин. цена" value="{{ request.GET.min_price }}" min="0" inputmode="numeric" pattern="[0-9]*" class="auth-input">
+    <input type="number" name="max_price" placeholder="Макс. цена" value="{{ request.GET.max_price }}" min="0" inputmode="numeric" pattern="[0-9]*" class="auth-input">
+    <button type="submit" class="btn">Применить</button>
+</form>
+
+{% if error %}
+    <p style="color:#E6528A; margin-bottom:15px; font-size:16px;">
+        {{ error }}
+    </p>
+{% endif %}
+
+
+<div class="catalog-grid">
+  {% for p in products %}
+    <div class="product-card">
+      <img src="/static/{{ p.image }}" alt="{{ p.title }}">
+      <h3>{{ p.title }}</h3>
+      <p class="price">{{ p.price }} руб.</p>
+      <a href="{% url 'product_detail' p.id %}" class="btn">Подробнее</a>
+    </div>
+  {% empty %}
+    <p>В этой категории пока нет товаров.</p>
+  {% endfor %}
+</div>
+
+{% endblock %}

@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div class="flowers-decoration">
+  <img src="/static/src/flower2.png" class="flower flower-left flower-pos1" alt="text">
+   <img src="/static/src/flower3.png" class="flower flower-right flower-pos2" alt="text">
+  <!--<img src="/static/src/flower4.png" class="flower flower-left flower-pos3"> -->
+</div>
+
+<section class="banner-section">
+    <div class="banner-text">
+      <p class="banner-title">FLOWER HEAVEN</p>
+      <p>— магазин цветочных композиций и комнатных растений
+        Это не просто магазин, это настоящий оазис для всех любителей зелени.
+      </p>
+      <a href="{% url 'catalog' %}" class="btn">Посмотреть каталог</a>
+    </div>
+    <img src="/static/src/flower1.png" class="banner-image" alt="banner-image">
+</section>
+
+<section class="catalog-section">
+  <p class="section-title title">КАТАЛОГ</p>
+
+  <div class="home-products">
+    <div class="catalog-grid">
+      {% for p in products %}
+        <div class="product-card">
+          <img src="/static/{{ p.image }}" alt="{{ p.title }}">
+          <h3>{{ p.title }}</h3>
+          <p class="price">{{ p.price }} руб.</p>
+          <a href="{% url 'product_detail' p.id %}" class="btn">Подробнее</a>
+        </div>
+      {% endfor %}
+    </div>
+    <a href="{% url 'catalog' %}" class="btn btn_">Перейти в каталог</a>
+  </div>
+</section>
+
+{% endblock %}
